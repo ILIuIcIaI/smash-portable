@@ -1,0 +1,2 @@
+657a4d06b0ea42e9399b73deeffe1bcabd137b8c 2026-11-26
+smash-portable-fix 1 2026-11-28: runtime/gpu_vk.c - on Intel the pipeline cache is exported only while no pipeline is made (igvk64.dll crash in vkGetPipelineCacheData), an unchanged cache is not written again; built from C:\Claude\smash-portable\runtime-fix (build.py, smash-portable-fix.diff)

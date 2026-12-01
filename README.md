@@ -8,7 +8,10 @@ No launcher, no updates, no online. Built on [OpenSmash-Ultimate](https://github
 
 ## Download
 
-**[Smash-Portable-v1.0.0.zip](../../releases/latest)** (about 95 MB) from the Releases page.
+**[Smash-Portable-v1.0.0.zip](../../releases/latest)** (about 95 MB) from the Releases page, under Assets.
+
+Take that file, not GitHub's "Source code (zip)" or the green Code button: those hold only this page's files,
+without the Python, compiler and tools that the setup needs.
 
 ## Getting started
 
